@@ -1,0 +1,4 @@
+各条目授权见正文末尾「授权」行；原文多为公有领域，现代整理部分按各自声明。
+各子目录保留原始 LICENSE.txt，具体以子目录内文件为准。
+全站来源、授权与权利通知说明见 https://jingnan.net/legal.html
+权利通知 Issue 统一入口：https://github.com/jingnanqizi/chinese-classics/issues
